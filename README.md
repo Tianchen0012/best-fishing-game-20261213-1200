@@ -1,8 +1,8 @@
 # Duskwater — one evening on the lake
 
-![make.fun](https://make.fun/badge/best-fishing-game-20261213-1200.svg)
-![rank](https://make.fun/badge/best-fishing-game-20261213-1200/Tianchen0012/best-fishing-game-20261213-1200/rank.svg)
-![reward](https://make.fun/badge/best-fishing-game-20261213-1200/Tianchen0012/best-fishing-game-20261213-1200/reward.svg)
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/Tianchen0012/best-fishing-game-20261213-1200/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/Tianchen0012/best-fishing-game-20261213-1200/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 
 A complete fishing game in the browser: one evening, 17:00 until dark, on a
 dock over a lake that changes as the light dies. Cast into the reeds, open
